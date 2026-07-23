@@ -1130,3 +1130,36 @@ VERIFICATION GAME
 100%{transform:rotate(0);}
 
 }
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.gallery-item img {
+    width: 100%;
+    display: block;
+    transition: 0.4s ease;
+}
+
+.gallery-item span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-item:hover span {
+    opacity: 1;
+}
